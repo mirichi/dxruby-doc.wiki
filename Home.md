@@ -5,5 +5,4 @@ Welcome to the dxruby-doc wiki!
 * [Ayame/Ruby0.0.4(Ruby2.1-mswin32)](http://dxruby.osdn.jp/files/ayameruby004-mswin32-ruby21.zip)
 * [Ayame/Ruby0.0.4(Ruby2.2-mswin32)](http://dxruby.osdn.jp/files/ayameruby004-mswin32-ruby22.zip)
 * [Ayame/Ruby0.0.4(Ruby2.3-mswin32)](http://dxruby.osdn.jp/files/ayameruby004-mswin32-ruby23.zip)
-
 * [DXRuby1.4.4サンプル集](http://dxruby.osdn.jp/files/dxruby144-samples.zip)
