@@ -8,4 +8,4 @@ Welcome to the dxruby-doc wiki!
 * [DXRuby1.4.4サンプル集](http://dxruby.osdn.jp/files/dxruby144-samples.zip)
 
 最新開発版です。
-* [DXRuby-1.5.21dev.gem(Ruby2.1/2.2/2.3-mswin32)](http://dxruby.osdn.jp/files/dxruby-1.5.21dev.zip)
+* [DXRuby-1.5.22dev.gem(Ruby2.1/2.2/2.3-mswin32)](http://dxruby.osdn.jp/files/dxruby-1.5.22dev.zip)
